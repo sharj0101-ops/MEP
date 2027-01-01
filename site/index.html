@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharj Tirumalasetti · MEP BIM Technician · Revit MEP Portfolio</title>
+<meta name="description" content="MEP BIM and Revit MEP portfolio of Sharj Tirumalasetti: HVAC and chilled-water modelling, spaces, zones and loads, sized ductwork, plant and piping, schedules and a full drawing set in Revit 2027.">
+<meta property="og:title" content="Sharj Tirumalasetti · MEP BIM Technician">
+<meta property="og:description" content="Revit MEP portfolio: HVAC and chilled-water systems modelled, analysed, scheduled and documented.">
+<meta property="og:image" content="assets/img/3d-hvac-full.webp">
+<meta name="theme-color" content="#0a1622">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a1622;--ink2:#3c4a57;--mut:#6b7a88;--paper:#f4f6f8;--card:#fff;--line:#e1e6eb;--teal:#1fa5a0;--teal2:#7fdcd3;--blue:#2d6cdf;--mag:#c2369b;--red:#e0483c;--amb:#e0a100;
+--fh:'Manrope',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.6 var(--fb);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1220px,92vw);margin:0 auto}
+.sr{position:absolute;left:-9999px}
+.mono{font-family:var(--fm)}
+/* nav */
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,22,34,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;gap:11px;align-items:center;text-decoration:none}
+.brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--teal),var(--blue));font:800 13px var(--fh);color:#fff}
+.brand span{font:700 14px var(--fh);line-height:1.15}.brand small{display:block;font:500 11px var(--fb);color:#9fb2c2}
+.nl{margin-left:auto;display:flex;gap:2px}
+.nl a{font:500 13px var(--fb);color:#c9d6e1;text-decoration:none;padding:8px 12px;border-radius:9px}
+.nl a:hover,.nl a.on{background:rgba(255,255,255,.08);color:#fff}
+.cvb{font:600 13px var(--fb);text-decoration:none;padding:9px 14px;border-radius:10px;background:var(--teal);color:#04201e}
+#prog{position:fixed;top:64px;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--teal),var(--blue));z-index:51}
+/* hero */
+.hero{background:radial-gradient(900px 520px at 85% 20%,rgba(31,165,160,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(45,108,223,.18),transparent 60%),var(--ink);color:#fff;padding:130px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.08fr;gap:54px;align-items:center}
+.kick{font:600 12px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--teal2);display:flex;gap:10px;align-items:center}
+.kick:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal2);box-shadow:0 0 0 4px rgba(127,220,211,.2)}
+h1{font:800 clamp(38px,5.2vw,66px)/1.02 var(--fh);letter-spacing:-.03em;margin:20px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),#8fb6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#b9c8d5;font-size:17.5px;max-width:52ch}
+.role{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.role span{font:500 12.5px var(--fb);padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#dbe6ef}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:8px;align-items:center;font:600 14px var(--fb);text-decoration:none;padding:13px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.06)}
+.btn.pri{background:#fff;color:var(--ink);border-color:#fff}
+.hcard{position:relative;border-radius:20px;background:#fff;padding:14px;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.hcard img{border-radius:12px;width:100%;height:auto}
+.hcard .tag{position:absolute;left:24px;bottom:24px;font:500 11.5px var(--fm);background:rgba(10,22,34,.86);color:#d8e6f0;padding:7px 11px;border-radius:8px}
+.hcard .float{position:absolute;right:-18px;top:28px;background:var(--ink);border:1px solid rgba(255,255,255,.14);color:#fff;border-radius:14px;padding:12px 14px;font-size:12px;color:#aabdcc;animation:fl 6s ease-in-out infinite}
+.hcard .float b{display:block;font:800 22px var(--fh);color:#fff}
+.hcard .float.f2{top:auto;bottom:90px;right:auto;left:-22px;animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.hero .wrap.st{display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);overflow:hidden;margin-top:64px;position:relative}
+.stats div{background:#0e1d2c;padding:22px}
+.stats b{display:block;font:800 clamp(24px,2.6vw,32px)/1 var(--fh)}
+.stats span{display:block;color:#93a8ba;font-size:13px;margin-top:8px}
+/* sections */
+section{padding:100px 0}
+.eyb{font:600 12px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--teal);display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.eyb i{font-style:normal;color:var(--mut)}
+h2{font:800 clamp(30px,3.8vw,46px)/1.08 var(--fh);letter-spacing:-.02em;max-width:22ch}
+.sub{color:var(--ink2);font-size:17px;max-width:66ch;margin-top:14px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* profile */
+.prof{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-top:40px}
+.prof .card{padding:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.prof ul{list-style:none;display:grid;gap:12px;margin-top:14px}
+.prof li{padding-left:22px;position:relative;color:var(--ink2)}
+.prof li:before{content:"";position:absolute;left:0;top:10px;width:10px;height:2px;background:var(--teal)}
+.prof h3{font:800 18px var(--fh)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{font:500 13px var(--fb);padding:7px 12px;border-radius:999px;background:#e9f6f5;color:#0f5f5b;border:1px solid #c7ebe8}
+/* project */
+.proj{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.phd{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.phd .num{font:800 92px/0.8 var(--fh);color:transparent;-webkit-text-stroke:2px var(--teal)}
+.phd p{font:600 12px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.phd h2{margin-top:8px}
+.phd .ps{color:var(--mut);font-weight:500;margin-top:6px}
+.ov{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;margin:34px 0}
+.ov p{color:var(--ink2)}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.kv div{background:#fafbfc;padding:14px 16px}
+.kv dt{font:600 10.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.kv dd{font:600 14px var(--fb);margin-top:3px}
+.mx{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 10px}
+.mx div{padding:20px;border-radius:14px;background:var(--ink);color:#fff}
+.mx b{display:block;font:800 30px/1 var(--fh)}
+.mx span{display:block;color:#9fb3c4;font-size:13px;margin-top:8px}
+.did{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.did div{padding:22px;border:1px solid var(--line);border-radius:14px;background:#fafbfc}
+.did h4{font:800 15px var(--fh);margin-bottom:10px}
+.did li{list-style:none;padding:5px 0 5px 20px;position:relative;color:var(--ink2);font-size:14.5px}
+.did li:before{content:"→";position:absolute;left:0;color:var(--teal)}
+/* chapter nav inside project */
+.cn{position:sticky;top:64px;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:40px 0 0}
+.cn .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:10px 0}
+.cn .in::-webkit-scrollbar{display:none}
+.cn a{flex:0 0 auto;font:600 13px var(--fb);color:var(--ink2);text-decoration:none;padding:8px 13px;border-radius:10px}
+.cn a i{font:600 10.5px var(--fm);font-style:normal;color:var(--teal);margin-right:6px}
+.cn a.on,.cn a:hover{background:#e9f6f5;color:#0f5f5b}
+.ch{padding-top:56px}
+.chh{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;margin-bottom:22px}
+.chh .n{font:700 13px var(--fm);color:#fff;background:var(--teal);border-radius:10px;padding:10px 0;text-align:center}
+.chh h3{font:800 26px/1.15 var(--fh)}
+.chh p{color:var(--ink2);margin-top:6px;max-width:72ch}
+.chh .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chh .tools span{font:600 11px var(--fm);padding:4px 8px;border-radius:6px;background:#eef2f5;color:#405060}
+/* figures */
+.g{display:grid;gap:16px;margin-bottom:16px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g1{grid-template-columns:1fr}
+.f{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.f:hover{box-shadow:0 18px 40px rgba(10,22,34,.1);transform:translateY(-2px)}
+.f button{all:unset;cursor:zoom-in;display:block;background:#fff}
+.f button:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.f img{width:100%;height:280px;object-fit:contain;padding:12px}
+.g1 .f img{height:auto;max-height:620px}
+.g3 .f img{height:230px}
+.f.ui img{object-fit:cover;padding:0;object-position:top left}
+.f figcaption{padding:11px 14px;border-top:1px solid var(--line);background:#fafbfc;font-size:13.5px;display:flex;gap:10px;align-items:baseline;margin-top:auto}
+.f figcaption code{font:600 11px var(--fm);color:var(--teal);flex:0 0 auto}
+.f figcaption b{font-weight:600}
+.f figcaption span{color:var(--mut)}
+.callout{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:14px;background:#0f1f2e;color:#d4e1ea;margin:4px 0 18px;font-size:14.5px}
+.callout b{color:#fff}
+.callout .ic{flex:0 0 34px;height:34px;border-radius:10px;background:rgba(127,220,211,.16);display:grid;place-items:center;color:var(--teal2);font:700 14px var(--fm)}
+/* sheet browser */
+.sb{display:grid;grid-template-columns:260px 1fr;gap:16px;align-items:start}
+.sb .list{display:grid;gap:6px}
+.sb .list button{all:unset;cursor:pointer;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fafbfc;font:600 14px var(--fb);display:flex;gap:10px}
+.sb .list button i{font:600 11px var(--fm);font-style:normal;color:var(--teal);min-width:38px;padding-top:2px}
+.sb .list button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sb .list button[aria-selected=true] i{color:var(--teal2)}
+.sb .view{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.sb .view button{all:unset;cursor:zoom-in;display:block;width:100%}
+.sb .view img{width:100%;transition:opacity .3s}
+.sb .view p{padding:11px 14px;border-top:1px solid var(--line);font-size:13.5px;background:#fafbfc;color:var(--ink2)}
+/* outcomes */
+.oc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.oc div{padding:24px;border-radius:14px;border:1px solid var(--line);background:#fafbfc}
+.oc b{font:800 18px var(--fh);display:block;margin-bottom:8px;color:var(--teal)}
+.oc p{color:var(--ink2);font-size:14.5px}
+/* toolkit */
+.tk{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.tk div{padding:22px;border-radius:16px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.tk div:hover{transform:translateY(-3px);border-color:var(--teal)}
+.tk i{font:700 11px var(--fm);font-style:normal;color:var(--teal)}
+.tk b{display:block;font:800 16px var(--fh);margin:8px 0 6px}
+.tk span{font-size:13.5px;color:var(--ink2);line-height:1.5;display:block}
+.tk a{display:inline-block;margin-top:10px;font:600 12px var(--fb);color:var(--teal);text-decoration:none}
+.tk a:hover{text-decoration:underline}
+.lv{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;color:var(--mut)}
+/* live work */
+.dark{background:var(--ink);color:#fff}
+.dark .sub{color:#aabdcc}.dark .eyb{color:var(--teal2)}
+.lw{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.lw a{display:flex;flex-direction:column;text-decoration:none;border-radius:16px;overflow:hidden;background:#112334;border:1px solid rgba(255,255,255,.08);transition:transform .3s,border-color .3s}
+.lw a:hover{transform:translateY(-4px);border-color:var(--teal2)}
+.lw .im{aspect-ratio:16/9;background:#fff;overflow:hidden}
+.lw .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.lw a:hover .im img{transform:scale(1.05)}
+.lw .im.ph{display:grid;place-items:center;background:linear-gradient(135deg,#123a52,#0e6d69);color:#e6f4f3;font:700 18px/1.35 var(--fh);text-align:center}
+.lw .tx{padding:20px 22px 22px;display:grid;gap:8px;flex:1}
+.lw small{font:600 10.5px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--teal2)}
+.lw b{font:800 18px/1.25 var(--fh)}
+.lw p{font-size:14px;color:#9fb3c4}
+.lw .go{margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);font:600 13px var(--fb);display:flex;justify-content:space-between}
+/* experience */
+.xp{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:40px}
+.tl{display:grid;gap:14px;align-content:start}
+.tl>div{padding:20px 22px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;gap:16px}
+.tl span{font:600 12px var(--fm);color:var(--mut);padding-top:3px}
+.tl h4{font:800 16px var(--fh)}
+.tl .org{font-size:13.5px;color:var(--teal);font-weight:600;margin:2px 0 8px}
+.tl li{list-style:none;font-size:14px;color:var(--ink2);padding:3px 0 3px 18px;position:relative}
+.tl li:before{content:"";position:absolute;left:0;top:11px;width:8px;height:2px;background:var(--teal)}
+.certs{display:grid;gap:10px;align-content:start}
+.certs>div{padding:16px 18px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.certs b{display:block;font:700 14.5px var(--fh)}
+.certs span{font-size:13px;color:var(--mut)}
+/* contact */
+.ct{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.ct h2{max-width:16ch}
+.cl{display:grid;gap:10px}
+.cl a{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:12px;background:#112334;border:1px solid rgba(255,255,255,.08);text-decoration:none;transition:border-color .2s}
+.cl a:hover{border-color:var(--teal2)}
+.cl small{font:600 11px var(--fm);color:#8fa5b7;letter-spacing:.1em;text-transform:uppercase}
+.cl b{font-weight:600}
+footer{background:#07111b;color:#8fa5b7;padding:34px 0;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{color:#d4e1ea;text-decoration:none;margin-left:16px}
+footer a:hover{text-decoration:underline}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,10,16,.94);display:none;align-items:center;justify-content:center;padding:3vw}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:84vh;background:#fff;border-radius:10px}
+.lb p{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#d4e1ea;font:500 13px var(--fm)}
+.lb button{position:absolute;top:16px;right:20px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:10px;padding:8px 14px;font:600 13px var(--fb);cursor:pointer}
+.lb .nv{top:50%;transform:translateY(-50%);font-size:22px;padding:10px 16px}
+.lb .pv{left:20px;right:auto}.lb .nx{right:20px}
+@media(max-width:1060px){.hero .wrap,.prof,.ov,.xp,.ct{grid-template-columns:1fr}.tk{grid-template-columns:repeat(2,1fr)}.lw{grid-template-columns:1fr 1fr}.hcard .float{display:none}.nl{display:none}}
+@media(max-width:760px){.tl>div{grid-template-columns:1fr;gap:6px}.g2,.g3,.mx,.did,.oc,.sb,.lw,.stats{grid-template-columns:1fr 1fr}.g2,.g3,.did,.oc,.sb,.lw{grid-template-columns:1fr}section{padding:72px 0}.phd .num{font-size:64px}.sb .list{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tk,.mx,.stats{grid-template-columns:1fr 1fr}.chh{grid-template-columns:1fr}.chh .n{width:56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{.top,.cn,#prog,.lb{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>ST</b><span>Sharj Tirumalasetti<small>MEP BIM Technician · Revit MEP</small></span></a>
+    <nav class="nl" aria-label="Sections">
+      <a href="#profile">Profile</a><a href="#project">Project</a><a href="#toolkit">Revit MEP</a><a href="#live">Live work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="cvb" href="assets/Sharj_Tirumalasetti_MEP_CV.pdf" download>CV ↓</a>
+  </div>
+</header>
+<div id="prog" aria-hidden="true"></div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kick">MEP BIM · Revit MEP · HVAC &amp; chilled water</p>
+      <h1>Building services, <em>modelled to work.</em></h1>
+      <p class="lead">I model HVAC and chilled-water systems in Revit MEP, from spaces, zones and loads to sized ductwork, plant, piping, schedules and a coordinated drawing set. Live UK project experience in clash coordination to ISO 19650.</p>
+      <div class="role"><span>MEP BIM Technician</span><span>Revit MEP Technician</span><span>HVAC BIM Modeller</span><span>MEP BIM Coordinator</span></div>
+      <div class="cta"><a class="btn pri" href="#project">See the HVAC project →</a><a class="btn" href="assets/Sharj_Tirumalasetti_MEP_CV.pdf" download>Download CV</a></div>
+    </div>
+    <div class="hcard rv">
+      <img src="assets/img/3d-hvac-full.webp" width="2200" height="1308" alt="Revit MEP 3D view of the administrative building HVAC system: ductwork on two floors and roof plant" fetchpriority="high">
+      <span class="tag">Revit 2027 · Administrative Building · full HVAC model</span>
+      <div class="float"><b data-c="102575">0</b>CFM supply air scheduled</div>
+      <div class="float f2"><b data-c="14">0</b>heating &amp; cooling loads reports</div>
+    </div>
+  </div>
+  <div class="wrap st">
+    <div class="stats rv">
+      <div><b>2 AHUs</b><span>+ rooftop chiller and duty/standby pumps</span></div>
+      <div><b data-c="5688">0</b><span>m² analytical surfaces</span></div>
+      <div><b data-c="44">0</b><span>views, organised by discipline</span></div>
+      <div><b data-c="6">0</b><span>sheets with matchlines and legends</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <p class="eyb"><i>01</i>Profile</p>
+    <h2 class="rv">The systems inside the building, modelled so they can be built.</h2>
+    <div class="prof">
+      <div class="card rv"><h3>What I bring to an MEP team</h3>
+        <ul>
+          <li>Revit MEP modelling of air and water systems: AHUs, chillers, pumps, ductwork, pipework, air terminals and fittings</li>
+          <li>Engineering data from the model: spaces, zones, loads, airflow, outdoor air and pressure drop</li>
+          <li>Coordinated documentation: tagged plans, sections, legends and sheet sets</li>
+          <li>Live UK experience federating models, running clash detection and tracking BCF issues to ISO 19650</li>
+        </ul>
+        <div class="chips"><span>MSc Construction Management with BIM · Coventry</span><span>B.Tech Civil Engineering</span><span>Based in Coventry, UK</span></div>
+      </div>
+      <div class="card rv"><h3>Software</h3>
+        <div class="chips"><span>Revit MEP 2027</span><span>Navisworks Manage</span><span>ACC / BIM 360</span><span>Solibri</span><span>Revizto</span><span>BIMcollab</span><span>AutoCAD</span><span>IESVE</span><span>pyRevit</span><span>Python · SQL · Power BI</span></div>
+        <h3 style="margin-top:22px">Standards</h3>
+        <div class="chips"><span>BS EN ISO 19650</span><span>CDE · MIDP / TIDP</span><span>BCF · IFC</span><span>Uniclass 2015</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proj" id="project">
+  <div class="wrap">
+    <div class="phd rv"><span class="num">01</span><div><p>Project 01 · Mechanical · Revit MEP 2027</p><h2>Administrative Building: HVAC &amp; Chilled-Water Model</h2><p class="ps">Two storeys and roof plant · spaces to sheets in one model</p></div></div>
+    <div class="ov">
+      <p class="rv">A complete mechanical model for a two-storey administrative building. I placed and zoned spaces, ran heating and cooling load reports, set outdoor air by people and area, then modelled two outdoor AHUs, a rooftop chiller and pump set, sized supply and return ductwork to every diffuser, and the chilled- and hot-water pipework with its valves and gauges. The model is documented as six sheets with legends, tags and matchlines, and its schedules read flow and pressure drop straight from Revit's calculations.</p>
+      <dl class="kv rv"><div><dt>Discipline</dt><dd>Mechanical (HVAC)</dd></div><div><dt>Software</dt><dd>Revit MEP 2027</dd></div><div><dt>Scope</dt><dd>Level 1, Level 2, roof plant</dd></div><div><dt>My role</dt><dd>Sole modeller</dd></div><div><dt>Systems</dt><dd>Supply, return and fresh air; chilled and hot water</dd></div><div><dt>Output</dt><dd>44 views · 6 sheets · schedules · loads reports</dd></div></dl>
+    </div>
+    <div class="mx rv"><div><b>102,575</b><span>CFM supply air, scheduled at 1,524 Pa</span></div><div><b>98,591</b><span>CFM return air, scheduled at 2,779 Pa</span></div><div><b>3,000</b><span>CFM supply outlet on an outdoor AHU</span></div><div><b>14</b><span>heating and cooling loads reports</span></div></div>
+    <div class="did rv"><div><h4>What I did</h4><ul><li>Placed spaces, set space types and grouped them into HVAC zones</li><li>Ran loads reports and outdoor-air calculations</li><li>Modelled AHUs, chiller, pumps, ducts, pipes, terminals and fittings</li><li>Tagged, scheduled and documented the whole system on sheets</li></ul></div><div><h4>Workflow</h4><ul><li>Architectural shell → spaces → zones → loads</li><li>Equipment → mains → branches → terminals</li><li>Systems checked: flow, pressure drop, connectivity</li><li>Sections, legends, sheets with matchlines</li></ul></div></div>
+  </div>
+  <nav class="cn" aria-label="Project chapters"><div class="wrap in">
+    <a href="#c1"><i>02</i>Spaces &amp; loads</a><a href="#c2"><i>03</i>Air distribution</a><a href="#c3"><i>04</i>Plant &amp; piping</a><a href="#c4"><i>05</i>Coordination</a><a href="#c5"><i>06</i>Schedules</a><a href="#c6"><i>07</i>Drawing set</a><a href="#c7"><i>08</i>Outcomes</a>
+  </div></nav>
+  <div class="wrap">
+    <div class="ch" id="c1">
+      <div class="chh rv"><span class="n">02</span><div><h3>Spaces, Zones and Loads</h3><p>The engineering starts before any duct is drawn: every room becomes a space with a type and occupancy, spaces are grouped into zones, and Revit calculates the loads and fresh air each one needs.</p><div class="tools"><span>Spaces</span><span>Zones</span><span>Colour schemes</span><span>Heating &amp; Cooling Loads</span><span>Analytical model</span></div></div></div>
+      <div class="g g3">
+        <figure class="f"><button aria-label="Enlarge: analytical spaces"><img src="assets/img/3d-analytical-spaces.webp" alt="Analytical spaces in 3D" loading="lazy"></button><figcaption><code>AN-01</code><b>Analytical spaces</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: system zones"><img src="assets/img/3d-system-zones.webp" alt="HVAC system zones in 3D" loading="lazy"></button><figcaption><code>AN-02</code><b>HVAC zones</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: analytical surfaces"><img src="assets/img/3d-analytical-surfaces.webp" alt="Analytical surfaces in 3D" loading="lazy"></button><figcaption><code>AN-03</code><b>Analytical surfaces · 5,688 m²</b></figcaption></figure>
+      </div>
+      <div class="g g2">
+        <figure class="f"><button aria-label="Enlarge: Level 1 zone colour plan"><img src="assets/img/plan-level1-zones.webp" alt="Level 1 plan with a colour scheme" loading="lazy"></button><figcaption><code>PL-01</code><b>Level 1: colour scheme</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: Level 2 spaces colour plan"><img src="assets/img/plan-level2-spaces.webp" alt="Level 2 plan with a colour scheme" loading="lazy"></button><figcaption><code>PL-02</code><b>Level 2: colour scheme</b></figcaption></figure>
+      </div>
+      <div class="g g2">
+        <figure class="f ui"><button aria-label="Enlarge: loads report in Revit"><img src="assets/img/ui-04-loads-report.webp" alt="Revit heating and cooling loads report" loading="lazy"></button><figcaption><code>RVT-01</code><b>Loads report: peak cooling and heating per zone</b></figcaption></figure>
+        <figure class="f ui"><button aria-label="Enlarge: outdoor air schedule"><img src="assets/img/ui-03-outdoor-air-schedule.webp" alt="Space outdoor air schedule in Revit" loading="lazy"></button><figcaption><code>RVT-02</code><b>Outdoor air by people and by area, per space</b></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="ch" id="c2">
+      <div class="chh rv"><span class="n">03</span><div><h3>Air Distribution</h3><p>Supply and return mains run from each AHU, branch to every room and step down in size as flow drops away. Diffusers are hosted in the ceiling grid and tagged with their airflow.</p><div class="tools"><span>Duct systems</span><span>Duct sizing</span><span>Air terminals</span><span>Flex duct</span><span>Duct &amp; airflow tags</span><span>Reflected ceiling plans</span></div></div></div>
+      <div class="g g1"><figure class="f ui"><button aria-label="Enlarge: Level 1 reflected ceiling plan in Revit"><img src="assets/img/ui-01-rcp-level1.webp" alt="Revit 2027 reflected ceiling plan Level 1 with ductwork, diffusers and airflow tags" loading="lazy"></button><figcaption><code>RVT-03</code><b>Revit 2027: Level 1 ceiling plan, ducts sized and diffusers tagged at 497.9 CFM</b></figcaption></figure></div>
+      <div class="g g2">
+        <figure class="f"><button aria-label="Enlarge: Level 2 ductwork 3D"><img src="assets/img/3d-ducts-level2.webp" alt="Level 2 ductwork 3D" loading="lazy"></button><figcaption><code>3D-02</code><b>Level 2 duct network</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: Level 2 ceiling plan"><img src="assets/img/rcp-level2.webp" alt="Level 2 reflected ceiling plan" loading="lazy"></button><figcaption><code>RCP-02</code><b>Level 2 ceiling plan</b></figcaption></figure>
+      </div>
+      <div class="g g3">
+        <figure class="f"><button aria-label="Enlarge: Level 1 part A"><img src="assets/img/rcp-level1-a.webp" alt="Level 1 ceiling plan part A" loading="lazy"></button><figcaption><code>RCP-1A</code><b>Level 1, part A</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: Level 1 part B"><img src="assets/img/rcp-level1-b.webp" alt="Level 1 ceiling plan part B" loading="lazy"></button><figcaption><code>RCP-1B</code><b>Level 1, part B</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: air terminals legend"><img src="assets/img/legend-air.webp" alt="Legend of diffusers and duct types" loading="lazy"></button><figcaption><code>LG-01</code><b>Air legend: diffusers, ducts, dampers</b></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="ch" id="c3">
+      <div class="chh rv"><span class="n">04</span><div><h3>Plant and Piping</h3><p>Two outdoor AHUs, a chiller and a duty/standby pump set on the roof, connected by chilled- and hot-water pipework with isolation valves, strainers and gauges, all as connected MEP families.</p><div class="tools"><span>Mechanical equipment</span><span>Connectors</span><span>Piping systems</span><span>Pipe fittings &amp; accessories</span><span>Section box</span></div></div></div>
+      <div class="g g2">
+        <figure class="f ui"><button aria-label="Enlarge: AHU properties in Revit"><img src="assets/img/ui-06-ahu-properties.webp" alt="Revit outdoor AHU selected with mechanical properties" loading="lazy"></button><figcaption><code>RVT-04</code><b>Outdoor AHU: connectors, water flow and air flow parameters</b></figcaption></figure>
+        <figure class="f ui"><button aria-label="Enlarge: roof plant 3D with section box"><img src="assets/img/ui-05-roof-plant-3d.webp" alt="Revit roof plant 3D view with section box" loading="lazy"></button><figcaption><code>RVT-05</code><b>Roof plant isolated with a section box</b></figcaption></figure>
+      </div>
+      <div class="g g2">
+        <figure class="f"><button aria-label="Enlarge: roof plant 3D"><img src="assets/img/3d-roof-plant.webp" alt="Roof plant 3D: AHUs, chiller, pumps and pipework" loading="lazy"></button><figcaption><code>3D-03</code><b>Roof plant: AHUs, chiller, pumps</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: roof plant plan"><img src="assets/img/plan-roof-plant.webp" alt="Roof plant plan" loading="lazy"></button><figcaption><code>PL-03</code><b>Roof plant plan</b></figcaption></figure>
+      </div>
+      <div class="g g3">
+        <figure class="f"><button aria-label="Enlarge: AHU-01 plan"><img src="assets/img/plan-ahu01.webp" alt="AHU-01 enlarged plan" loading="lazy"></button><figcaption><code>PL-04</code><b>AHU-01 enlarged plan</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: AHU-02 plan"><img src="assets/img/plan-ahu02.webp" alt="AHU-02 enlarged plan" loading="lazy"></button><figcaption><code>PL-05</code><b>AHU-02 enlarged plan</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: chiller and pumps plan"><img src="assets/img/plan-chiller-pumps.webp" alt="Chiller and pumps enlarged plan" loading="lazy"></button><figcaption><code>PL-06</code><b>Chiller and pumps</b></figcaption></figure>
+      </div>
+      <div class="g g3">
+        <figure class="f"><button aria-label="Enlarge: valve section"><img src="assets/img/sec-3-valves.webp" alt="Section through pipework with tagged valves and gauges" loading="lazy"></button><figcaption><code>SE-03</code><b>Pipework section: valves and gauges tagged</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: piping section"><img src="assets/img/sec-7-piping.webp" alt="Section through chilled-water piping" loading="lazy"></button><figcaption><code>SE-07</code><b>Pipework section: fittings tagged</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: piping legend"><img src="assets/img/legend-pipe.webp" alt="Legend of pipe accessories" loading="lazy"></button><figcaption><code>LG-02</code><b>Pipe legend: valves, gauges, strainer</b></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="ch" id="c4">
+      <div class="chh rv"><span class="n">05</span><div><h3>Coordination in Section</h3><p>Height is where MEP goes wrong. Sections and mechanical elevations prove that ducts and equipment fit between floor levels and clear the structure.</p><div class="tools"><span>Sections</span><span>Elevations</span><span>Levels</span><span>Discipline-based views</span></div></div></div>
+      <div class="g g2">
+        <figure class="f"><button aria-label="Enlarge: section 2"><img src="assets/img/sec-2.webp" alt="Section through ducts with level datums" loading="lazy"></button><figcaption><code>SE-02</code><b>Section from Level 2 to roof</b></figcaption></figure>
+        <figure class="f"><button aria-label="Enlarge: south elevation"><img src="assets/img/elev-south.webp" alt="South mechanical elevation" loading="lazy"></button><figcaption><code>EL-01</code><b>South elevation, mechanical</b></figcaption></figure>
+      </div>
+      <p class="callout rv"><span class="ic">BCF</span><span><b>Coordination on a live project.</b> On a UK data centre at BIMWISE, I federated models, ran clash detection in Navisworks, ACC and Solibri, and tracked every issue as BCF to close-out. The workflow is shown in full in my <a href="https://sharj0101-ops.github.io/Common/#co" style="color:var(--teal2)">Main portfolio →</a></span></p>
+    </div>
+
+    <div class="ch" id="c5">
+      <div class="chh rv"><span class="n">06</span><div><h3>Engineering Schedules</h3><p>Where the model stops being geometry: schedules grouped by system, with flow and pressure drop calculated by Revit, not typed in.</p><div class="tools"><span>Duct schedule</span><span>Duct weight schedule</span><span>Space outdoor air</span><span>Sorting &amp; grouping</span><span>Calculated values</span></div></div></div>
+      <div class="g g1"><figure class="f ui"><button aria-label="Enlarge: duct schedule"><img src="assets/img/ui-02-duct-schedule.webp" alt="Revit duct schedule grouped by system with flow and pressure drop" loading="lazy"></button><figcaption><code>RVT-06</code><b>Duct schedule: grouped by system and size, with flow and pressure drop</b></figcaption></figure></div>
+    </div>
+
+    <div class="ch" id="c6">
+      <div class="chh rv"><span class="n">07</span><div><h3>The Drawing Set</h3><p>Six sheets from the same model: a Level 1 master plan split into two parts with matchlines, a 3D sheet and two roof plant sheets, each with a legend and title block.</p><div class="tools"><span>Sheets</span><span>Title blocks</span><span>Matchlines</span><span>Legends</span><span>Vector PDF export</span></div></div></div>
+      <div class="sb rv">
+        <div class="list" role="tablist" aria-label="Sheets" id="sheets"></div>
+        <div class="view" role="tabpanel"><button id="sheetbtn" aria-label="Enlarge sheet"><img id="sheetimg" src="assets/img/sheet-a103.webp" alt="" loading="lazy"></button><p id="sheetcap"></p></div>
+      </div>
+    </div>
+
+    <div class="ch" id="c7" style="padding-bottom:20px">
+      <div class="chh rv"><span class="n">08</span><div><h3>Project Outcomes</h3></div></div>
+      <div class="oc rv"><div><b>Analysed</b><p>Spaces, zones, loads and outdoor air set up first, so the system is sized from the building's needs.</p></div><div><b>Modelled</b><p>A connected HVAC and chilled-water system from roof plant to every diffuser, with valves, gauges and fittings.</p></div><div><b>Documented</b><p>44 organised views, engineering schedules and a six-sheet set with legends and matchlines.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <div class="wrap">
+    <p class="eyb"><i>02</i>Revit MEP toolkit</p>
+    <h2 class="rv">What I can do in Revit MEP, with the evidence.</h2>
+    <p class="sub rv">Each skill links to where it is shown in the project above.</p>
+    <div class="tk" id="tk"></div>
+  </div>
+</section>
+
+<section class="dark" id="live">
+  <div class="wrap">
+    <p class="eyb"><i>03</i>MEP on live work</p>
+    <h2 class="rv">Beyond one model.</h2>
+    <p class="sub rv">Services coordination on a live UK project, HVAC delivery for US clients, and research on how a building's cooling demand behaves.</p>
+    <div class="lw">
+      <a class="rv" href="https://sharj0101-ops.github.io/Common/#co"><span class="im"><img src="assets/img/live-coordination.webp" alt="Navisworks Clash Detective review on the data centre" loading="lazy"></span><span class="tx"><small>BIMWISE UK · live data centre</small><b>MEP clash coordination</b><p>Federated models, clash detection in Navisworks, ACC and Solibri, BCF issues tracked to close-out in Revizto.</p><span class="go">See the workflow <em>→</em></span></span></a>
+      <a class="rv" href="#experience"><span class="im ph"><span>Revit · SketchUp<br>US commercial projects</span></span><span class="tx"><small>Newmark · US commercial clients</small><b>HVAC ductwork in live projects</b><p>Modelled HVAC ductwork and coordinated services inside the architectural model, with revisions managed through QA checks.</p><span class="go">See experience <em>→</em></span></span></a>
+      <a class="rv" href="https://sharj0101-ops.github.io/Common/research/"><span class="im"><img src="assets/img/live-research.webp" alt="Power BI prediction results page" loading="lazy"></span><span class="tx"><small>MSc research · Coventry University</small><b>Predicting chilled-water demand</b><p>Hourly electricity and chilled-water data for a 21-storey building, tested with machine learning against a persistence baseline.</p><span class="go">Open the research <em>→</em></span></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="eyb"><i>04</i>Experience</p>
+    <h2 class="rv">Experience and education</h2>
+    <div class="xp">
+      <div class="tl">
+        <div class="rv"><span>Mar 2026 – Aug 2026</span><div><h4>BIM Coordinator: Training Programme &amp; Internship</h4><p class="org">BIMWISE UK Ltd · live UK data centre</p><ul><li>Federated discipline models on shared coordinates with worksets</li><li>Ran clash detection in Navisworks, ACC Model Coordination and Solibri; tracked BCF issues in Revizto</li><li>Set up the ACC CDE to ISO 19650; authored the MIDP with task-team TIDPs</li></ul></div></div>
+        <div class="rv"><span>Oct 2024 – Nov 2025</span><div><h4>BIM Designer: Architectural &amp; MEP Modelling</h4><p class="org">Newmark · Hyderabad, India</p><ul><li>Modelled HVAC ductwork and coordinated services within the architectural model</li><li>Produced Revit models and 2D drawings for US commercial clients across concurrent projects</li></ul></div></div>
+        <div class="rv"><span>Jun 2024 – Sep 2024</span><div><h4>Estimation Engineer</h4><p class="org">KN Construction Consultants LLP · Hyderabad</p><ul><li>Quantity take-offs, BOQs and cost estimates from drawings</li></ul></div></div>
+        <div class="rv"><span>Jan 2026 – Jan 2027</span><div><h4>MSc Construction Management with BIM</h4><p class="org">Coventry University, UK</p><ul><li>Dissertation: predicting electricity and cooling demand with SQL, Python and Power BI</li></ul></div></div>
+        <div class="rv"><span>2020 – 2024</span><div><h4>B.Tech Civil Engineering</h4><p class="org">VNR VJIET, Hyderabad</p></div></div>
+      </div>
+      <div class="certs">
+        <div class="rv"><b>IESVE Summer School Graduate</b><span>HVAC, daylight, thermal bridging, parametric · IES Ltd · Aug 2026</span></div>
+        <div class="rv"><b>Revit MEP Essential Training</b><span>LinkedIn Learning</span></div>
+        <div class="rv"><b>Professional BIM Coordinator Programme (ISO 19650)</b><span>BIMWISE UK Ltd · Aug 2026 · Cert. BIMWB1701</span></div>
+        <div class="rv"><b>Autodesk Forma Certification</b><span>Autodesk</span></div>
+        <div class="rv"><b>Revit, AutoCAD, SketchUp</b><span>EduCADD Learning Solutions</span></div>
+        <div class="rv"><b>CIOB Member · APM Student Member</b><span>APM No. P0685457</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="wrap ct">
+    <div><p class="eyb"><i>05</i>Contact</p><h2 class="rv">Looking for an MEP BIM role in the UK.</h2><p class="sub rv">Open to MEP BIM Technician, Revit MEP Technician, HVAC BIM Modeller and MEP BIM Coordinator roles.</p></div>
+    <div class="cl rv">
+      <a href="mailto:sharj0101@gmail.com"><small>Email</small><b>sharj0101@gmail.com</b></a>
+      <a href="tel:+447721449513"><small>Phone</small><b>+44 7721 449513</b></a>
+      <a href="https://www.linkedin.com/in/sharj-tirumalasetti" rel="noopener"><small>LinkedIn</small><b>sharj-tirumalasetti</b></a>
+      <a href="assets/Sharj_Tirumalasetti_MEP_CV.pdf" download><small>CV</small><b>Download PDF ↓</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2027 Sharj Tirumalasetti · MEP BIM · Revit MEP · HVAC</span><span>More work:<a href="https://sharj0101-ops.github.io/Common/">Main portfolio</a><a href="https://sharj0101-ops.github.io/Structural-Architectural-/">Structural &amp; Architectural</a><a href="https://sharj0101-ops.github.io/Common/research/">MSc Research</a></span></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button id="lbx">Close ✕</button><button class="nv pv" id="lbp" aria-label="Previous image">‹</button><img id="lbi" alt=""><button class="nv nx" id="lbn" aria-label="Next image">›</button><p id="lbc"></p></div>
+
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// progress + active links
+const prog=$('#prog');addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const act=(sel)=>{const ls=$$(sel);const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});ls.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));t&&o.observe(t)})};
+act('.nl a');act('.cn a');
+// reveal
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.1});$$('.rv').forEach(el=>rv.observe(el));
+// counters
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.c,f=v=>Math.round(v).toLocaleString('en-GB');if(RM){el.textContent=f(to);return}const t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/1400);el.textContent=f(to*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(st)};requestAnimationFrame(st)}),{threshold:.4});$$('[data-c]').forEach(el=>co.observe(el));
+// toolkit
+const TK=[['Spaces &amp; zones','Spaces with types and occupancy, grouped into HVAC zones, shown with colour schemes.','#c1'],
+['Loads analysis','14 heating and cooling loads reports: peak loads, airflow and checksums per zone.','#c1'],
+['Outdoor air','Fresh air set per space by people and by area, scheduled for review.','#c1'],
+['Duct systems','Supply, return and fresh-air systems from each AHU, sized main to branch.','#c2'],
+['Air terminals','Ceiling-hosted supply and return diffusers, flex duct and balancing dampers.','#c2'],
+['Tags &amp; annotation','Duct size and airflow tags, valve and gauge tags, level datums and legends.','#c2'],
+['Mechanical equipment','Outdoor AHUs, chiller and pumps with connectors and flow parameters.','#c3'],
+['Piping systems','Chilled- and hot-water pipework with gate, ball and check valves, strainers, gauges.','#c3'],
+['Views &amp; section boxes','44 views organised by discipline and sub-discipline; section boxes to isolate plant.','#c4'],
+['Schedules','Duct, duct weight, spaces, outdoor air and analytical schedules, grouped by system.','#c5'],
+['Calculated values','Flow and pressure drop computed by Revit and read into schedules.','#c5'],
+['Sheets &amp; export','Six sheets with matchlines, legends and title blocks, exported to vector PDF.','#c6']];
+$('#tk').innerHTML=TK.map((t,i)=>`<div class="rv"><i>${String(i+1).padStart(2,'0')}</i><b>${t[0]}</b><span>${t[1]}</span><a href="${t[2]}">See it →</a></div>`).join('');
+$$('#tk .rv').forEach(el=>rv.observe(el));
+// sheets
+const SH=[['A101','Level 1 · Part A','sheet-a101','Level 1 HVAC plan, part A, with matchline to part B and air legend'],['A102','Level 1 · Part B','sheet-a102','Level 1 HVAC plan, part B'],['A103','Level 1 · Master Plan','sheet-a103','Key plan of the whole floor'],['A104','3D Views','sheet-a104','Level 1, Level 2 and roof 3D views on one sheet'],['A106','Roof Region 1','sheet-a106','Roof plant region 1: enlarged plans, sections and pipe legend'],['A107','Roof Region 2','sheet-a107','Roof plant region 2: enlarged plans and sections']];
+const sl=$('#sheets');SH.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('role','tab');b.setAttribute('aria-selected',i===2);b.innerHTML=`<i>${s[0]}</i>${s[1]}`;b.onclick=()=>show(i);sl.appendChild(b)});
+function show(i){const s=SH[i];$$('#sheets button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));const im=$('#sheetimg');im.style.opacity=.2;im.onload=()=>im.style.opacity=1;im.src='assets/img/'+s[2]+'.webp';im.alt='Sheet '+s[0]+': '+s[1];$('#sheetcap').textContent=s[0]+' · '+s[3]}
+show(2);
+// lightbox with prev/next
+const lb=$('#lb'),li=$('#lbi'),lc=$('#lbc');let set=[],idx=0,last;
+function items(){return $$('.f button').map(b=>({src:b.querySelector('img').src,cap:[...b.closest('figure').querySelector('figcaption').children].map(x=>x.textContent.trim()).join('  ·  ')}))}
+function open(i){set=items();idx=i;last=document.activeElement;render();lb.classList.add('on');$('#lbx').focus()}
+function render(){li.src=set[idx].src;li.alt=set[idx].cap;lc.textContent=set[idx].cap+'  ·  '+(idx+1)+' / '+set.length}
+function close(){lb.classList.remove('on');last&&last.focus()}
+$$('.f button').forEach((b,i)=>b.addEventListener('click',()=>open(i)));
+$('#sheetbtn').onclick=()=>{set=[{src:$('#sheetimg').src,cap:$('#sheetcap').textContent}];idx=0;last=document.activeElement;render();lb.classList.add('on');$('#lbx').focus()};
+$('#lbx').onclick=close;$('#lbp').onclick=()=>{idx=(idx-1+set.length)%set.length;render()};$('#lbn').onclick=()=>{idx=(idx+1)%set.length;render()};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')$('#lbn').click();if(e.key==='ArrowLeft')$('#lbp').click()});
+})();
+</script>
+</body>
+</html>
